@@ -38,11 +38,11 @@ def describe_small(df: pd.DataFrame, name: str) -> None:
     print(df.head(5).to_string())
     for col in df.columns:
         s = df[col]
-        # 过滤 1：只看"文本类"的列（object / 字符串 / 分类），跳过数值列
+        # fliter 1: only look at columns with texts
         if not (s.dtype == object or pd.api.types.is_string_dtype(s)
                 or isinstance(s.dtype, pd.CategoricalDtype)):
             continue
-        # 过滤 2：取第一个非空值，如果是数组/列表就跳过（无法哈希，会报错）
+        # filter 2: skip arrays / lists
         first = s.dropna().iloc[0] if s.notna().any() else None
         if isinstance(first, (list, tuple, np.ndarray)):
             continue
