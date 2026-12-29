@@ -1,9 +1,3 @@
----
-noteId: "220d97e003ca11f2a348c5037093fbbe"
-tags: []
-
----
-
 # drosophila-connectome-esn
 
 Echo State Networks (reservoir computing) built on the *Drosophila* male CNS connectome.

@@ -1,9 +1,9 @@
-# Data (too large for GitHub; download separately)
+# Data
 data/
 *.feather
 *.parquet
 
-# Local tooling / chat history
+# Chat history
 .cc-history/
 .notebook/
 .claude/
@@ -16,7 +16,7 @@ __pycache__/
 venv/
 .env
 
-# OS / editor
+# Editor
 .DS_Store
 Thumbs.db
 .vscode/
