@@ -1,0 +1,22 @@
+# Data (too large for GitHub; download separately)
+data/
+*.feather
+*.parquet
+
+# Local tooling / chat history
+.cc-history/
+.notebook/
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
